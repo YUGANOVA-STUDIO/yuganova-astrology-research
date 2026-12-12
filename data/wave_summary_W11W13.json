@@ -1,0 +1,11 @@
+{
+  "wave": "W11W13",
+  "executed_at_utc": "2026-12-12T10:58:33Z",
+  "processed": 26,
+  "PASS": 26,
+  "QUARANTINE": 0,
+  "REJECT": 0,
+  "reasons": {
+    "OK": 26
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "generated_at_utc": "2026-12-12T10:58:33Z",
+  "total_records": 188,
+  "phase6_ephemeris_ready": 187,
+  "d1_lagna_eligible": 161,
+  "varga_d2_d30_eligible": 68,
+  "d60_strict_tier_a_eligible": 21,
+  "tier_counts": {
+    "TIER_C_MODERATE": 93,
+    "TIER_B_HIGH": 47,
+    "TIER_D1_CHANDRA_ONLY": 26,
+    "TIER_D2_HARD_QUARANTINE": 1,
+    "TIER_A_GOLD": 21
+  },
+  "tier_by_cohort": {
+    "IQ": {
+      "TIER_C_MODERATE": 72,
+      "TIER_B_HIGH": 32,
+      "TIER_D1_CHANDRA_ONLY": 26,
+      "TIER_D2_HARD_QUARANTINE": 1
+    },
+    "AA": {
+      "TIER_A_GOLD": 13,
+      "TIER_B_HIGH": 6,
+      "TIER_C_MODERATE": 7
+    },
+    "NC": {
+      "TIER_C_MODERATE": 8,
+      "TIER_B_HIGH": 6,
+      "TIER_A_GOLD": 4
+    },
+    "LM": {
+      "TIER_C_MODERATE": 6,
+      "TIER_A_GOLD": 4,
+      "TIER_B_HIGH": 3
+    }
+  },
+  "tier_by_domain": {
+    "DOM-01": {
+      "TIER_C_MODERATE": 14,
+      "TIER_B_HIGH": 6,
+      "TIER_D1_CHANDRA_ONLY": 2,
+      "TIER_D2_HARD_QUARANTINE": 1,
+      "TIER_A_GOLD": 5
+    },
+    "DOM-02": {
+      "TIER_C_MODERATE": 3,
+      "TIER_B_HIGH": 3,
+      "TIER_D1_CHANDRA_ONLY": 2,
+      "TIER_A_GOLD": 1
+    },
+    "DOM-03": {
+      "TIER_C_MODERATE": 9,
+      "TIER_D1_CHANDRA_ONLY": 4,
+      "TIER_A_GOLD": 1,
+      "TIER_B_HIGH": 2
+    },
+    "DOM-04": {
+      "TIER_C_MODERATE": 7,
+      "TIER_B_HIGH": 1
+    },
+    "DOM-05": {
+      "TIER_C_MODERATE": 13,
+      "TIER_D1_CHANDRA_ONLY": 2,
+      "TIER_B_HIGH": 4,
+      "TIER_A_GOLD": 6
+    },
+    "DOM-06": {
+      "TIER_B_HIGH": 10,
+      "TIER_C_MODERATE": 5,
+      "TIER_D1_CHANDRA_ONLY": 2
+    },
+    "DOM-07": {
+      "TIER_D1_CHANDRA_ONLY": 3,
+      "TIER_B_HIGH": 2,
+      "TIER_C_MODERATE": 2,
+      "TIER_A_GOLD": 2
+    },
+    "DOM-08": {
+      "TIER_C_MODERATE": 9,
+      "TIER_B_HIGH": 5,
+      "TIER_D1_CHANDRA_ONLY": 2
+    },
+    "DOM-09": {
+      "TIER_B_HIGH": 3,
+      "TIER_C_MODERATE": 5,
+      "TIER_D1_CHANDRA_ONLY": 2
+    },
+    "DOM-10": {
+      "TIER_C_MODERATE": 5,
+      "TIER_D1_CHANDRA_ONLY": 1
+    },
+    "DOM-11": {
+      "TIER_B_HIGH": 2,
+      "TIER_C_MODERATE": 5,
+      "TIER_A_GOLD": 4
+    },
+    "DOM-12": {
+      "TIER_B_HIGH": 5,
+      "TIER_C_MODERATE": 6,
+      "TIER_D1_CHANDRA_ONLY": 1,
+      "TIER_A_GOLD": 1
+    },
+    "DOM-13": {
+      "TIER_C_MODERATE": 7,
+      "TIER_D1_CHANDRA_ONLY": 2,
+      "TIER_B_HIGH": 1,
+      "TIER_A_GOLD": 1
+    },
+    "DOM-14": {
+      "TIER_B_HIGH": 3,
+      "TIER_D1_CHANDRA_ONLY": 3,
+      "TIER_C_MODERATE": 3
+    }
+  },
+  "precision_counts": {
+    "ROUNDED_5MIN": 61,
+    "NON_ROUNDED_MINUTE": 55,
+    "ROUNDED_15MIN": 24,
+    "ROUNDED_30MIN": 21,
+    "ROUNDED_60MIN": 26,
+    "EXACT_SECOND": 1
+  },
+  "tz_resolution_methods": {
+    "IANA_TZDB_VERIFIED": 145,
+    "QUARANTINED_TZ_LABEL_CONFLICT": 1,
+    "HISTORICAL_STATUTE_OVERRIDE": 1,
+    "MERIDIAN_LMT_EXACT": 9,
+    "ADB_AND_IANA_VERIFIED_MATCH": 30,
+    "HISTORICAL_COUNTY_ZONE_OVERRIDE": 1,
+    "HISTORICAL_STATE_DST_OVERRIDE": 1
+  },
+  "countries_count": 24,
+  "country_counts": {
+    "IN": 119,
+    "US": 35,
+    "DE": 5,
+    "BE": 3,
+    "IE": 3,
+    "FR": 3,
+    "IT": 2,
+    "NL": 2,
+    "HR": 1,
+    "RO": 1,
+    "CD": 1,
+    "CA": 1,
+    "SG": 1,
+    "OM": 1,
+    "MY": 1,
+    "PL": 1,
+    "MX": 1,
+    "BR": 1,
+    "AR": 1,
+    "IL": 1,
+    "GB": 1,
+    "CH": 1,
+    "ES": 1,
+    "CL": 1
+  }
+}
