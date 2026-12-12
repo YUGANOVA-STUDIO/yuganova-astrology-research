@@ -1,0 +1,162 @@
+{
+  "manifest_version": "1.0.0-LOCKED",
+  "locked_at_step": "Phase 4, Step 13",
+  "selection_protocol": "BLIND_PRE_EPHEMERIS_OUTCOME_VERIFIED",
+  "ephemeris_status": "UNCOMPUTED_PENDING_PHASE_6",
+  "pairs": [
+    {
+      "pair_id": "MP-01",
+      "tier": "TIER_1_BIOLOGICAL_TWIN_8MIN",
+      "domains": [
+        "DOM-01",
+        "DOM-06"
+      ],
+      "chart_a": "Elaine Roth (1929-01-17 00:07 CST)",
+      "chart_b": "Eilaine Roth (1929-01-17 00:15 CST)",
+      "hypothesis": "8-min shift (~2 deg Lagna) vs 4.4-yr longevity and cancer-mortality divergence"
+    },
+    {
+      "pair_id": "MP-02",
+      "tier": "TIER_1_IDENTICAL_TWIN_5MIN",
+      "domains": [
+        "DOM-01"
+      ],
+      "chart_a": "Jonathan Borlée (1988-02-22 19:26 MET)",
+      "chart_b": "Kevin Borlée (1988-02-22 19:31 MET)",
+      "hypothesis": "Shared elite 400m career stability across 5-min gap vs D60 medal margin"
+    },
+    {
+      "pair_id": "MP-03",
+      "tier": "TIER_1_IDENTICAL_TWIN_1MIN",
+      "domains": [
+        "DOM-03",
+        "DOM-01"
+      ],
+      "chart_a": "John Grimes (1991-10-16 13:04 IST)",
+      "chart_b": "Edward Grimes (1991-10-16 13:05 IST)",
+      "hypothesis": "1-min stability floor: verifies engine does not hallucinate divergence over 60 seconds"
+    },
+    {
+      "pair_id": "MP-04",
+      "tier": "TIER_1_REAL_QUERY_TWIN_10MIN",
+      "domains": [
+        "DOM-12",
+        "DOM-10",
+        "DOM-11"
+      ],
+      "chart_a": "Pune Twin A (YN-IQ-12-W09-0002, 17/08/1969 21:10 pm)",
+      "chart_b": "Pune Twin B (Co-twin anchor 21:00 pm, -10 min)",
+      "hypothesis": "Adversarial twin property litigation divergence across D4/D3/D9"
+    },
+    {
+      "pair_id": "MP-05",
+      "tier": "TIER_1_EPOCH_TWIN_6DAY_1879",
+      "domains": [
+        "DOM-09",
+        "DOM-08"
+      ],
+      "chart_a": "Albert Einstein (1879-03-14 Ulm, forced exile 1933)",
+      "chart_b": "Otto Hahn (1879-03-08 Frankfurt, stayed in Germany, age 89)",
+      "hypothesis": "Holds slow outer planets constant to isolate Lagna/Moon/Dasha driving exile vs homeland stability"
+    },
+    {
+      "pair_id": "MP-06",
+      "tier": "TIER_2_OUTCOME_DIVERGENT_AA",
+      "domains": [
+        "DOM-05"
+      ],
+      "chart_a": "Angelina Jolie (3 marriages, 2016-09-19 contested divorce)",
+      "chart_b": [
+        "Denzel Washington (43+ yr intact)",
+        "Ron Howard (51+ yr intact)"
+      ],
+      "hypothesis": "Separates true 7th/D9/Venus/DK rupture signatures from fame noise"
+    },
+    {
+      "pair_id": "MP-07",
+      "tier": "TIER_2_OUTCOME_DIVERGENT_AA",
+      "domains": [
+        "DOM-03",
+        "DOM-12"
+      ],
+      "chart_a": "Nicolas Cage ($14M IRS tax debt & 4 foreclosures 2009)",
+      "chart_b": [
+        "Nolan Ryan (2 banks & 4 ranches)",
+        "Sebastián Piñera ($2.4B billionaire)"
+      ],
+      "hypothesis": "Isolates true 2/11/8/12 debt collapse from high cashflow volatility"
+    },
+    {
+      "pair_id": "MP-08",
+      "tier": "TIER_2_OUTCOME_DIVERGENT_AA",
+      "domains": [
+        "DOM-02",
+        "DOM-06"
+      ],
+      "chart_a": "Steve Jobs (Apple ouster 1985-09-16, pancreatic cancer death age 56)",
+      "chart_b": "Harry Lewis (co-founded chain with wife, $29.2M exit 1987, lived to 93)",
+      "hypothesis": "Tests D10 founder retention vs ouster and vitality resilience in CA founders"
+    },
+    {
+      "pair_id": "MP-09",
+      "tier": "TIER_2_OUTCOME_DIVERGENT_AA",
+      "domains": [
+        "DOM-11"
+      ],
+      "chart_a": [
+        "Martha Stewart (federal prison 2004-10-08)",
+        "O. J. Simpson (robbery conviction 2008-10-03)"
+      ],
+      "chart_b": "Anthony Kennedy (US Supreme Court Justice 1988-02-18, spotless record)",
+      "hypothesis": "Separates Bandhana/6-8-12 conviction from strong 6th/10th/Saturn judicial authority"
+    },
+    {
+      "pair_id": "MP-10",
+      "tier": "TIER_2_OUTCOME_DIVERGENT_AA",
+      "domains": [
+        "DOM-01",
+        "DOM-11"
+      ],
+      "chart_a": "Donald Trump (2x impeached + 34 felony convictions + 2x President)",
+      "chart_b": [
+        "Jimmy Carter (President, Nobel, age 100)",
+        "Calvin L. Rampton (3-term Gov, age 93)"
+      ],
+      "hypothesis": "Distinguishes scandal-laden Raja Yoga from clean executive authority"
+    },
+    {
+      "pair_id": "MP-11",
+      "tier": "TIER_2_OUTCOME_DIVERGENT_AA",
+      "domains": [
+        "DOM-07"
+      ],
+      "chart_a": [
+        "Robin Williams (suicide 2014-08-11)",
+        "Kurt Cobain (suicide 1994-04-05)"
+      ],
+      "chart_b": [
+        "Ron Howard (multi-decade stability)",
+        "Jon Bon Jovi (multi-decade stability)"
+      ],
+      "hypothesis": "Isolates true Moon/4th/Mercury crisis signatures from artistic sensitivity controls"
+    },
+    {
+      "pair_id": "MP-12",
+      "tier": "TIER_2_OUTCOME_DIVERGENT_AA",
+      "domains": [
+        "DOM-13",
+        "DOM-06"
+      ],
+      "chart_a": [
+        "Ayrton Senna (crash age 34)",
+        "Frida Kahlo (bus crash age 18)",
+        "Caroline Knapp (cancer age 42)"
+      ],
+      "chart_b": [
+        "Henri Content (age 110)",
+        "Queen Elizabeth II (age 96)"
+      ],
+      "hypothesis": "Calibrates genuine 8th/Maraka/Mars-Rahu trauma against extreme longevity controls"
+    }
+  ]
+}

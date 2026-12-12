@@ -1,0 +1,120 @@
+name: Phase 4+5 — Checkpoint 2 Sync & Forensic Triage Pipeline
+
+on:
+  workflow_dispatch:
+    inputs:
+      sync_phase4_checkpoint2:
+        description: "Auto-ingest Phase 4 (AA/NC/LM) if not yet in master_corpus.jsonl"
+        required: true
+        type: boolean
+        default: true
+      input_mode:
+        description: "Phase 5 input source"
+        required: true
+        type: choice
+        default: "auto"
+        options:
+          - auto
+          - master_jsonl
+          - batches_csv
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yuganova-phase5-forensic-write
+  cancel-in-progress: false
+
+jobs:
+  run-phase5-forensic:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies (includes IANA tzdata)
+        run: pip install --quiet -r requirements.txt
+
+      - name: Validate locked Phase 1-5 JSON configs
+        run: |
+          python -c "
+          import json
+          for p in [
+            'config/astro_contract_v1.json',
+            'config/significator_map_v1.json',
+            'config/matched_pairs_manifest_v1.json',
+            'config/phase4_lm_timeline_registry_v1.json',
+            'config/gazetteer_v1.json',
+            'config/historical_tz_overrides_v1.json',
+            'config/triage_policy_v1.json',
+          ]:
+            json.load(open(p, encoding='utf-8'))
+            print('[OK]', p)
+          "
+
+      - name: Idempotently sync Phase 4 Checkpoint 2 batches (AA, NC, LM) if missing
+        if: inputs.sync_phase4_checkpoint2
+        run: |
+          python - << 'EOF'
+          import json, subprocess, sys
+          from pathlib import Path
+
+          metrics_p = Path("data/corpus_metrics.json")
+          cohorts = {}
+          if metrics_p.exists():
+              cohorts = json.loads(metrics_p.read_text(encoding="utf-8")).get("cohort_counts", {})
+
+          jobs = [
+              ("AA_BENCHMARK", "AA", "W11W13", "batches/phase4_aa_benchmarks.csv"),
+              ("NEGATIVE_CONTROL", "NC", "W12", "batches/phase4_nc_controls.csv"),
+              ("LONGITUDINAL_MULTI_EVENT", "LM", "W14", "batches/phase4_lm_longitudinal.csv"),
+          ]
+          ran_any = False
+          for c_name, c_code, wave_id, csv_path in jobs:
+              if cohorts.get(c_name, 0) == 0 and Path(csv_path).exists():
+                  print(f"[SYNC] Ingesting {c_name} ({wave_id}) from {csv_path}...")
+                  subprocess.run([
+                      sys.executable, "scripts/yn_harvest_pipeline.py",
+                      "--wave", wave_id, "--cohort", c_code,
+                      "--default-domain", "DOM-01",
+                      "--ingest-csv", csv_path, "--data-dir", "data"
+                  ], check=True)
+                  ran_any = True
+              else:
+                  print(f"[SKIP] {c_name} already present (count={cohorts.get(c_name, 0)})")
+
+          if ran_any:
+              subprocess.run([sys.executable, "scripts/audit_corpus_stats.py", "--data-dir", "data"], check=True)
+          EOF
+
+      - name: Run Phase 5 Forensic Parsing, Geocoding, UTC/JD & 4-Tier Triage
+        run: |
+          python scripts/phase5_forensic_pipeline.py             --config-dir config             --data-dir data             --batches-dir batches             --input-mode "${{ inputs.input_mode }}"
+
+      - name: Upload Phase 5 Forensic Artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: phase5-forensic-triaged-corpus
+          path: data/
+          retention-days: 90
+
+      - name: Commit Audited Phase 4+5 Ledgers Safely Back to Repo
+        run: |
+          git config user.name "YugaNova-Research-Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Phase 4+5: sync Checkpoint 2 & generate forensic triaged corpus"
+            git pull --rebase origin "${{ github.ref_name }}"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi

@@ -1,0 +1,706 @@
+{
+  "registry_version": "1.0.0-LOCKED",
+  "locked_at_step": "Phase 4, Step 14",
+  "cohort": "LONGITUDINAL_MULTI_EVENT",
+  "ephemeris_status": "UNCOMPUTED_PENDING_PHASE_6",
+  "subjects": [
+    {
+      "subject": "Jacques Chirac",
+      "raw_dob": "29 November 1932",
+      "raw_tob": "12:00 (= 12:00 noon) GMT h0e",
+      "raw_pob": "Paris, France, 48n52, 2e20",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1956-03-16",
+          "grade": "T1",
+          "domain": "DOM-05",
+          "polarity": "MILESTONE",
+          "desc": "Marriage to Bernadette Chodron de Courcel"
+        },
+        {
+          "date": "1974",
+          "grade": "T3",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "First appointment as Prime Minister of France"
+        },
+        {
+          "date": "1990-04",
+          "grade": "T2",
+          "domain": "DOM-10.03",
+          "polarity": "DISTRESS",
+          "desc": "Daughter Laurence attempted suicide"
+        },
+        {
+          "date": "1995",
+          "grade": "T3",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Elected President of France (1995-2007)"
+        },
+        {
+          "date": "2002-07-14",
+          "grade": "T1",
+          "domain": "DOM-13.01",
+          "polarity": "DISTRESS",
+          "desc": "Survived Bastille Day assassination attempt"
+        },
+        {
+          "date": "2005-09-02",
+          "grade": "T1",
+          "domain": "DOM-06.02",
+          "polarity": "DISTRESS",
+          "desc": "Hospitalized with vascular hematoma"
+        },
+        {
+          "date": "2011-12-15",
+          "grade": "T1",
+          "domain": "DOM-11.02",
+          "polarity": "DISTRESS",
+          "desc": "Convicted of diverting public funds; 2-yr suspended prison sentence"
+        },
+        {
+          "date": "2019-09-26",
+          "grade": "T1",
+          "domain": "DOM-06.01",
+          "polarity": "DISTRESS",
+          "desc": "Died in Paris at age 86"
+        }
+      ]
+    },
+    {
+      "subject": "Al Gore",
+      "raw_dob": "31 March 1948",
+      "raw_tob": "12:53 (= 12:53 PM) EST h5w",
+      "raw_pob": "Washington, District of Columbia, 38n54, 77w02",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1969-06",
+          "grade": "T2",
+          "domain": "DOM-01",
+          "polarity": "MILESTONE",
+          "desc": "Joined US Army"
+        },
+        {
+          "date": "1973-08-06",
+          "grade": "T1",
+          "domain": "DOM-10",
+          "polarity": "MILESTONE",
+          "desc": "Birth of daughter Karenna"
+        },
+        {
+          "date": "1987-06-29",
+          "grade": "T1",
+          "domain": "DOM-01",
+          "polarity": "MILESTONE",
+          "desc": "Announced first presidential candidacy"
+        },
+        {
+          "date": "1988-04-21",
+          "grade": "T1",
+          "domain": "DOM-01.03",
+          "polarity": "DISTRESS",
+          "desc": "Withdrew presidential candidacy"
+        },
+        {
+          "date": "1989-04",
+          "grade": "T2",
+          "domain": "DOM-10.03",
+          "polarity": "DISTRESS",
+          "desc": "Son Albert hit by car"
+        },
+        {
+          "date": "1993-01-20",
+          "grade": "T1",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Inaugurated Vice President of the United States"
+        },
+        {
+          "date": "2000-12-12",
+          "grade": "T1",
+          "domain": "DOM-01.03",
+          "polarity": "DISTRESS",
+          "desc": "Lost US Presidential election (Bush v. Gore)"
+        },
+        {
+          "date": "2004-12-15",
+          "grade": "T1",
+          "domain": "DOM-10.04",
+          "polarity": "DISTRESS",
+          "desc": "Death of mother"
+        }
+      ]
+    },
+    {
+      "subject": "Tom Daschle",
+      "raw_dob": "9 December 1947",
+      "raw_tob": "13:55 (= 1:55 PM) CST h6w",
+      "raw_pob": "Aberdeen, South Dakota, 45n28, 98w29",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1986-11",
+          "grade": "T2",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Won US Senate seat"
+        },
+        {
+          "date": "2001-06-04",
+          "grade": "T1",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Became US Senate Majority Leader"
+        },
+        {
+          "date": "2004-11-02",
+          "grade": "T1",
+          "domain": "DOM-01.03",
+          "polarity": "DISTRESS",
+          "desc": "Lost US Senate re-election bid"
+        },
+        {
+          "date": "2008-12-11",
+          "grade": "T1",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Nominated Secretary of Health and Human Services"
+        },
+        {
+          "date": "2009-02-03",
+          "grade": "T1",
+          "domain": "DOM-01.03",
+          "polarity": "DISTRESS",
+          "desc": "Withdrew nomination over unpaid taxes"
+        }
+      ]
+    },
+    {
+      "subject": "Jayne Mansfield",
+      "raw_dob": "19 April 1933",
+      "raw_tob": "09:11 (= 09:11 AM) EST h5w",
+      "raw_pob": "Lower Merion, Pennsylvania, 40n02, 75w18",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1950-05-06",
+          "grade": "T1",
+          "domain": "DOM-05",
+          "polarity": "MILESTONE",
+          "desc": "First marriage (Paul J. Mansfield)"
+        },
+        {
+          "date": "1958-01-08",
+          "grade": "T1",
+          "domain": "DOM-05.04",
+          "polarity": "DISTRESS",
+          "desc": "First divorce finalized"
+        },
+        {
+          "date": "1958-01-13",
+          "grade": "T1",
+          "domain": "DOM-05.07",
+          "polarity": "MILESTONE",
+          "desc": "Second marriage (Mickey Hargitay)"
+        },
+        {
+          "date": "1963-04-30",
+          "grade": "T1",
+          "domain": "DOM-05.04",
+          "polarity": "DISTRESS",
+          "desc": "Second divorce (Mexican decree)"
+        },
+        {
+          "date": "1964-09-04",
+          "grade": "T1",
+          "domain": "DOM-05.07",
+          "polarity": "MILESTONE",
+          "desc": "Third marriage (Matt Cimber)"
+        },
+        {
+          "date": "1966-07",
+          "grade": "T2",
+          "domain": "DOM-05.04",
+          "polarity": "DISTRESS",
+          "desc": "Separated from third husband"
+        },
+        {
+          "date": "1967-06-29",
+          "grade": "T1",
+          "domain": "DOM-13.01",
+          "polarity": "DISTRESS",
+          "desc": "Fatal car accident in Slidell, LA at age 34"
+        }
+      ]
+    },
+    {
+      "subject": "Bob Knight",
+      "raw_dob": "25 October 1940",
+      "raw_tob": "08:42 (= 08:42 AM) EST h5w",
+      "raw_pob": "Massillon, Ohio, 40n48, 81w31",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1960",
+          "grade": "T3",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Big Ten championship titles"
+        },
+        {
+          "date": "1963-04-17",
+          "grade": "T1",
+          "domain": "DOM-05",
+          "polarity": "MILESTONE",
+          "desc": "First marriage (Nancy Falk)"
+        },
+        {
+          "date": "1985",
+          "grade": "T3",
+          "domain": "DOM-05.04",
+          "polarity": "DISTRESS",
+          "desc": "Divorced first wife"
+        },
+        {
+          "date": "1988",
+          "grade": "T3",
+          "domain": "DOM-05.07",
+          "polarity": "MILESTONE",
+          "desc": "Second marriage (Karen Vieth Edgar)"
+        },
+        {
+          "date": "1991-05",
+          "grade": "T2",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Inducted into National Basketball Hall of Fame"
+        },
+        {
+          "date": "2023-11-01",
+          "grade": "T1",
+          "domain": "DOM-06.01",
+          "polarity": "DISTRESS",
+          "desc": "Died in Bloomington, Indiana at age 83"
+        }
+      ]
+    },
+    {
+      "subject": "Barry Bostwick",
+      "raw_dob": "24 February 1945",
+      "raw_tob": "09:55 (= 09:55 AM) PWT h7w",
+      "raw_pob": "San Mateo, California, 37n34, 122w19",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1977",
+          "grade": "T3",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Won Tony Award"
+        },
+        {
+          "date": "1987",
+          "grade": "T3",
+          "domain": "DOM-05",
+          "polarity": "MILESTONE",
+          "desc": "First marriage (Stacy Nelkin)"
+        },
+        {
+          "date": "1991",
+          "grade": "T3",
+          "domain": "DOM-05.04",
+          "polarity": "DISTRESS",
+          "desc": "Divorced first wife"
+        },
+        {
+          "date": "1993",
+          "grade": "T3",
+          "domain": "DOM-05.07",
+          "polarity": "MILESTONE",
+          "desc": "Second marriage (Sherri Ellen Jensen)"
+        },
+        {
+          "date": "1995-05",
+          "grade": "T2",
+          "domain": "DOM-10",
+          "polarity": "MILESTONE",
+          "desc": "Birth of son Brian"
+        },
+        {
+          "date": "1996-10",
+          "grade": "T2",
+          "domain": "DOM-10",
+          "polarity": "MILESTONE",
+          "desc": "Birth of daughter Chelsea"
+        },
+        {
+          "date": "1997-07",
+          "grade": "T2",
+          "domain": "DOM-06.02",
+          "polarity": "DISTRESS",
+          "desc": "Prostate surgery"
+        }
+      ]
+    },
+    {
+      "subject": "Eric Benét",
+      "raw_dob": "15 October 1966",
+      "raw_tob": "05:00 (= 05:00 AM) CDT h5w",
+      "raw_pob": "Milwaukee, Wisconsin, 43n02, 87w54",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1991",
+          "grade": "T3",
+          "domain": "DOM-10",
+          "polarity": "MILESTONE",
+          "desc": "Birth of daughter India"
+        },
+        {
+          "date": "2001-01",
+          "grade": "T2",
+          "domain": "DOM-05",
+          "polarity": "MILESTONE",
+          "desc": "Marriage to Halle Berry"
+        },
+        {
+          "date": "2005",
+          "grade": "T3",
+          "domain": "DOM-05.04",
+          "polarity": "DISTRESS",
+          "desc": "Divorce from Halle Berry"
+        },
+        {
+          "date": "2011-07-31",
+          "grade": "T1",
+          "domain": "DOM-05.07",
+          "polarity": "MILESTONE",
+          "desc": "Second marriage (Manuela Testolini)"
+        },
+        {
+          "date": "2014-07",
+          "grade": "T2",
+          "domain": "DOM-10",
+          "polarity": "MILESTONE",
+          "desc": "Birth of daughter Amoura Luna"
+        }
+      ]
+    },
+    {
+      "subject": "Nastassja Kinski",
+      "raw_dob": "24 January 1961",
+      "raw_tob": "00:54 (= 12:54 AM) MET h1e",
+      "raw_pob": "Berlin, Germany, 52n29, 13e21",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1976",
+          "grade": "T3",
+          "domain": "DOM-04",
+          "polarity": "MILESTONE",
+          "desc": "Met director Roman Polanski"
+        },
+        {
+          "date": "1981",
+          "grade": "T3",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Golden Globe Best Actress award"
+        },
+        {
+          "date": "1984",
+          "grade": "T3",
+          "domain": "DOM-05",
+          "polarity": "MILESTONE",
+          "desc": "Marriage to Ibrahim Moussa"
+        },
+        {
+          "date": "1992",
+          "grade": "T3",
+          "domain": "DOM-05.04",
+          "polarity": "DISTRESS",
+          "desc": "Divorce from Ibrahim Moussa & bitter custody/domestic assault fight"
+        },
+        {
+          "date": "1995",
+          "grade": "T3",
+          "domain": "DOM-04.02",
+          "polarity": "DISTRESS",
+          "desc": "End of relationship with Quincy Jones"
+        }
+      ]
+    },
+    {
+      "subject": "Sacha Distel",
+      "raw_dob": "29 January 1933",
+      "raw_tob": "13:45 (= 1:45 PM) GMT h0e",
+      "raw_pob": "Paris, France, 48n52, 2e20",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1958",
+          "grade": "T3",
+          "domain": "DOM-04",
+          "polarity": "MILESTONE",
+          "desc": "Relationship with Brigitte Bardot"
+        },
+        {
+          "date": "1959",
+          "grade": "T3",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "First musical hits"
+        },
+        {
+          "date": "1970",
+          "grade": "T3",
+          "domain": "DOM-06.01",
+          "polarity": "DISTRESS",
+          "desc": "Thyroid cancer diagnosis (also year of biggest hit song)"
+        },
+        {
+          "date": "1985",
+          "grade": "T3",
+          "domain": "DOM-13.01",
+          "polarity": "DISTRESS",
+          "desc": "Non-fatal car crash severely injuring passenger"
+        },
+        {
+          "date": "1997",
+          "grade": "T3",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Awarded French Legion of Honour"
+        },
+        {
+          "date": "2004-07-22",
+          "grade": "T1",
+          "domain": "DOM-06.01",
+          "polarity": "DISTRESS",
+          "desc": "Died after long illness at age 71"
+        }
+      ]
+    },
+    {
+      "subject": "Robert Bruce Merrifield",
+      "raw_dob": "15 July 1921",
+      "raw_tob": "00:30 (= 12:30 AM) CST h6w",
+      "raw_pob": "Polytechnic, Texas, 32n43, 97w16",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1949-06-20",
+          "grade": "T1",
+          "domain": "DOM-05",
+          "polarity": "MILESTONE",
+          "desc": "Marriage to Elizabeth Furlong (6 children)"
+        },
+        {
+          "date": "1984",
+          "grade": "T3",
+          "domain": "DOM-08.06",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Nobel Prize in Chemistry"
+        },
+        {
+          "date": "2006-05-14",
+          "grade": "T1",
+          "domain": "DOM-06.01",
+          "polarity": "DISTRESS",
+          "desc": "Died after long illness at age 84"
+        }
+      ]
+    },
+    {
+      "subject": "Paul van Kempen",
+      "raw_dob": "16 May 1893",
+      "raw_tob": "03:00 (= 03:00 AM) LST m4e53",
+      "raw_pob": "Zoeterwoude, Netherlands, 52n07, 4e30",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1913-09-01",
+          "grade": "T1",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Joined Concertgebouw Orchestra Amsterdam"
+        },
+        {
+          "date": "1932-11-15",
+          "grade": "T1",
+          "domain": "DOM-09.02",
+          "polarity": "MILESTONE",
+          "desc": "Naturalized as German citizen"
+        },
+        {
+          "date": "1933-07-22",
+          "grade": "T1",
+          "domain": "DOM-10.04",
+          "polarity": "DISTRESS",
+          "desc": "Death of father"
+        },
+        {
+          "date": "1941-08-15",
+          "grade": "T1",
+          "domain": "DOM-05",
+          "polarity": "MILESTONE",
+          "desc": "Marriage to Marie Gertrud Hegenbart"
+        },
+        {
+          "date": "1942-05-28",
+          "grade": "T1",
+          "domain": "DOM-10.04",
+          "polarity": "DISTRESS",
+          "desc": "Death of mother"
+        },
+        {
+          "date": "1951-01-28",
+          "grade": "T1",
+          "domain": "DOM-01.03",
+          "polarity": "DISTRESS",
+          "desc": "Fired/denounced in Amsterdam"
+        },
+        {
+          "date": "1955-12-08",
+          "grade": "T1",
+          "domain": "DOM-06.02",
+          "polarity": "DISTRESS",
+          "desc": "Died after liver operation at age 62"
+        }
+      ]
+    },
+    {
+      "subject": "Gene Kelly",
+      "raw_dob": "23 August 1912",
+      "raw_tob": "07:00 (= 07:00 AM) EST h5w",
+      "raw_pob": "Pittsburgh, Pennsylvania, 40n26, 80w0",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1935",
+          "grade": "T3",
+          "domain": "DOM-02",
+          "polarity": "MILESTONE",
+          "desc": "Opened two dance schools"
+        },
+        {
+          "date": "1941",
+          "grade": "T3",
+          "domain": "DOM-05",
+          "polarity": "MILESTONE",
+          "desc": "First marriage (Betsy Blair)"
+        },
+        {
+          "date": "1952",
+          "grade": "T3",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Released Singin' in the Rain"
+        },
+        {
+          "date": "1957",
+          "grade": "T3",
+          "domain": "DOM-05.04",
+          "polarity": "DISTRESS",
+          "desc": "Divorced first wife"
+        },
+        {
+          "date": "1960",
+          "grade": "T3",
+          "domain": "DOM-05.07",
+          "polarity": "MILESTONE",
+          "desc": "Second marriage (Jeannie Coyne)"
+        },
+        {
+          "date": "1962-03-03",
+          "grade": "T1",
+          "domain": "DOM-10",
+          "polarity": "MILESTONE",
+          "desc": "Birth of son Timothy"
+        },
+        {
+          "date": "1983-12-22",
+          "grade": "T1",
+          "domain": "DOM-12.01",
+          "polarity": "DISTRESS",
+          "desc": "House destroyed by fire"
+        },
+        {
+          "date": "1990",
+          "grade": "T3",
+          "domain": "DOM-05.07",
+          "polarity": "MILESTONE",
+          "desc": "Third marriage (Patricia Ward)"
+        },
+        {
+          "date": "1994",
+          "grade": "T3",
+          "domain": "DOM-01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "National Medal of Arts"
+        }
+      ]
+    },
+    {
+      "subject": "Anne Zernike",
+      "raw_dob": "30 April 1887",
+      "raw_tob": "18:00 (= 6:00 PM) LST m4e53",
+      "raw_pob": "Amsterdam, Netherlands, 52n22, 4e54",
+      "rodden": "AA",
+      "events": [
+        {
+          "date": "1911-11-05",
+          "grade": "T1",
+          "domain": "DOM-14.01",
+          "polarity": "PEAK_SUCCESS",
+          "desc": "Ordained as first female pastor in the Netherlands"
+        },
+        {
+          "date": "1915-09-30",
+          "grade": "T1",
+          "domain": "DOM-05",
+          "polarity": "MILESTONE",
+          "desc": "Marriage to painter Jan Mankes"
+        },
+        {
+          "date": "1918-03-01",
+          "grade": "T1",
+          "domain": "DOM-10",
+          "polarity": "MILESTONE",
+          "desc": "Birth of son Beint (PhD awarded 1918)"
+        },
+        {
+          "date": "1920-04-23",
+          "grade": "T1",
+          "domain": "DOM-13.04",
+          "polarity": "DISTRESS",
+          "desc": "Death of husband Jan Mankes from TB"
+        },
+        {
+          "date": "1922-10-30",
+          "grade": "T1",
+          "domain": "DOM-10.04",
+          "polarity": "DISTRESS",
+          "desc": "Death of father"
+        },
+        {
+          "date": "1932-01-11",
+          "grade": "T1",
+          "domain": "DOM-10.04",
+          "polarity": "DISTRESS",
+          "desc": "Death of mother"
+        },
+        {
+          "date": "1972-03-06",
+          "grade": "T1",
+          "domain": "DOM-06.01",
+          "polarity": "DISTRESS",
+          "desc": "Died after years of disease at age 84"
+        }
+      ]
+    }
+  ]
+}

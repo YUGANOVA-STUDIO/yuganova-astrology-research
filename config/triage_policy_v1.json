@@ -1,0 +1,77 @@
+{
+  "policy_version": "1.0.0-LOCKED",
+  "locked_at_step": "Phase 5, Step 18",
+  "astro_contract_ref": "config/astro_contract_v1.json",
+  "d1_lagna_cusp_margin_deg": 1.5,
+  "d9_lagna_cusp_margin_deg": 0.4,
+  "d60_strict_tier_a_only": true,
+  "tiers": {
+    "TIER_A_GOLD": {
+      "rank": 1,
+      "label": "Tier A — Gold (AA Unrounded)",
+      "max_varga": "D60",
+      "eligible_layers": [
+        "D1_PLANETS",
+        "D1_LAGNA_HOUSES",
+        "D2_D30_VARGAS",
+        "D60_SHASHTIAMSHA",
+        "VIMSHOTTARI_MD",
+        "VIMSHOTTARI_AD",
+        "VIMSHOTTARI_PD",
+        "SLOW_TRANSIT",
+        "FAST_TRANSIT"
+      ],
+      "discovery_role": "CORE_BENCHMARK_FULL_STACK"
+    },
+    "TIER_B_HIGH": {
+      "rank": 2,
+      "label": "Tier B — High (AA 5–15m / IQ Unrounded)",
+      "max_varga": "D30",
+      "eligible_layers": [
+        "D1_PLANETS",
+        "D1_LAGNA_HOUSES",
+        "D2_D30_VARGAS",
+        "VIMSHOTTARI_MD",
+        "VIMSHOTTARI_AD",
+        "VIMSHOTTARI_PD_IF_T1_T2",
+        "SLOW_TRANSIT",
+        "FAST_TRANSIT"
+      ],
+      "discovery_role": "CORE_DISCOVERY_NO_D60"
+    },
+    "TIER_C_MODERATE": {
+      "rank": 3,
+      "label": "Tier C — Moderate (AA 30–60m / IQ 5–15m / Minor Geo-DST Flag)",
+      "max_varga": "D1",
+      "eligible_layers": [
+        "D1_PLANETS",
+        "D1_LAGNA_HOUSES_IF_NOT_CUSP",
+        "D9_PLANET_SIGNS_ONLY",
+        "VIMSHOTTARI_MD",
+        "VIMSHOTTARI_AD",
+        "SLOW_TRANSIT"
+      ],
+      "discovery_role": "MACRO_D1_AND_DASHA_DISCOVERY"
+    },
+    "TIER_D1_CHANDRA_ONLY": {
+      "rank": 4,
+      "label": "Tier D1 — Low / Chandra-Only (IQ :00/:30 / Approx / Noon)",
+      "max_varga": "CHANDRA_D1_PLANETS_ONLY",
+      "eligible_layers": [
+        "D1_PLANETS",
+        "CHANDRA_MOON_LAGNA",
+        "VIMSHOTTARI_MD",
+        "VIMSHOTTARI_AD",
+        "SLOW_TRANSIT"
+      ],
+      "discovery_role": "CHANDRA_LAGNA_AND_PHASE12_SAFETY_DEGRADED"
+    },
+    "TIER_D2_HARD_QUARANTINE": {
+      "rank": 5,
+      "label": "Tier D2 — Hard Quarantine (Unresolved TZ Conflict)",
+      "max_varga": "NONE",
+      "eligible_layers": [],
+      "discovery_role": "QUARANTINED_EXCLUDED_FROM_EPHEMERIS"
+    }
+  }
+}

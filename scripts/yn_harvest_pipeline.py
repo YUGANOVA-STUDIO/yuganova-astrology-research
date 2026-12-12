@@ -244,12 +244,23 @@ def infer_step5_temporal(
     text: str,
     post_published_date: Optional[str],
     raw_window: Optional[str] = None,
+    raw_dob: Optional[str] = None,
 ) -> Tuple[str, str, str, str, Optional[str]]:
-    t = text.lower()
+    # Step 10/15 dob_text_exclusion guard: mask self-reported birth date clauses so DOB never triggers T1
+    cleaned = text
+    if raw_dob and raw_dob.strip():
+        cleaned = re.sub(re.escape(raw_dob.strip()), " [SELF_DOB_MASKED] ", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(
+        r"(?:i\s+was\s+born\s+on|born\s+on|birth\s+chart\s*\(|dob\s*[:\-]|जन्म\s*तिथि|मेरा\s*जन्म)\s*[^.!?\n]{0,45}",
+        " [SELF_DOB_CLAUSE_MASKED] ",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    t = cleaned.lower()
     window = raw_window
 
     exact_day = re.search(
-        r"\b(\d{1,2}[-/.]\d{1,2}[-/.]\d{4}|\d{1,2}\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*\s+\d{4})\b",
+        r"\b(\d{1,2}[-/.]\s*\d{1,2}[-/.]\s*\d{4}|\d{4}-\d{2}-\d{2}|\d{1,2}(?:st|nd|rd|th)?\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*\s+\d{4}|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*\s+\d{1,2}(?:st|nd|rd|th)?,?\s+\d{4})\b",
         t,
         flags=re.IGNORECASE,
     )
@@ -429,7 +440,7 @@ def build_and_gate_record(
     case_id = ledger.next_case_id(cohort_code, dom_num, wave_id)
 
     nature, subtype, t_grade, v_grade, window_txt = infer_step5_temporal(
-        scrubbed_query, post_date, raw.get("raw_event_time_window")
+        scrubbed_query, post_date, raw.get("raw_event_time_window"), raw_dob=raw_dob
     )
     eligible_layers = TIMING_MATRIX.get((subtype, t_grade), ["NATAL_VARGA"])
     preconception = detect_preconceptions(scrubbed_query)

@@ -1,0 +1,1076 @@
+{
+  "gazetteer_version": "1.0.0-LOCKED",
+  "locked_at_step": "Phase 5, Step 16",
+  "canonical_places_count": 115,
+  "alias_mappings_count": 128,
+  "places": {
+    "aberdeen washington": {
+      "lat": 46.9754,
+      "lon": -123.8157,
+      "country_iso": "US",
+      "iana_tz": "America/Los_Angeles",
+      "canonical_name": "Aberdeen, Washington, USA",
+      "geo_flags": []
+    },
+    "agra": {
+      "lat": 27.1767,
+      "lon": 78.0081,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Agra, Uttar Pradesh, India",
+      "geo_flags": []
+    },
+    "ahmedabad": {
+      "lat": 23.0225,
+      "lon": 72.5714,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Ahmedabad, Gujarat, India",
+      "geo_flags": []
+    },
+    "akola": {
+      "lat": 20.7002,
+      "lon": 77.0082,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Akola, Maharashtra, India",
+      "geo_flags": []
+    },
+    "alagapuri": {
+      "lat": 9.6313,
+      "lon": 77.7666,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Alagapuri, Virudhunagar, Tamil Nadu, India",
+      "geo_flags": [
+        "GEO_AMBIGUOUS_MULTI_TOWN_INDIA"
+      ]
+    },
+    "aligarh": {
+      "lat": 27.8974,
+      "lon": 78.088,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Aligarh, Uttar Pradesh, India",
+      "geo_flags": []
+    },
+    "allahabad": {
+      "lat": 25.4358,
+      "lon": 81.8463,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Prayagraj (Allahabad), Uttar Pradesh, India",
+      "geo_flags": [
+        "HISTORICAL_CITY_NAME_ALIAS"
+      ]
+    },
+    "ambala cantt": {
+      "lat": 30.361,
+      "lon": 76.8485,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Ambala Cantonment, Haryana, India",
+      "geo_flags": []
+    },
+    "amritsar": {
+      "lat": 31.634,
+      "lon": 74.8723,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Amritsar, Punjab, India",
+      "geo_flags": []
+    },
+    "anantapur": {
+      "lat": 14.6819,
+      "lon": 77.6006,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Anantapur, Andhra Pradesh, India",
+      "geo_flags": []
+    },
+    "asika": {
+      "lat": 19.6141,
+      "lon": 84.666,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Asika (Aska), Ganjam, Odisha, India",
+      "geo_flags": []
+    },
+    "auraiya": {
+      "lat": 26.4652,
+      "lon": 79.5092,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Auraiya, Uttar Pradesh, India",
+      "geo_flags": []
+    },
+    "bakloh cantt": {
+      "lat": 32.4655,
+      "lon": 75.9256,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Bakloh Cantonment, Chamba, Himachal Pradesh, India",
+      "geo_flags": []
+    },
+    "bangalore": {
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Bengaluru, Karnataka, India",
+      "geo_flags": []
+    },
+    "bapatla": {
+      "lat": 15.9044,
+      "lon": 80.4675,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Bapatla, Andhra Pradesh, India",
+      "geo_flags": []
+    },
+    "barmer": {
+      "lat": 25.75,
+      "lon": 71.38,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Barmer, Rajasthan, India",
+      "geo_flags": []
+    },
+    "baroda": {
+      "lat": 22.3072,
+      "lon": 73.1812,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Vadodara (Baroda), Gujarat, India",
+      "geo_flags": [
+        "HISTORICAL_CITY_NAME_ALIAS"
+      ]
+    },
+    "bhabua": {
+      "lat": 25.0417,
+      "lon": 83.6128,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Bhabua, Kaimur, Bihar, India",
+      "geo_flags": []
+    },
+    "bhanjanagar": {
+      "lat": 19.93,
+      "lon": 84.58,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Bhanjanagar, Ganjam, Odisha, India",
+      "geo_flags": []
+    },
+    "bhavnagar": {
+      "lat": 21.7645,
+      "lon": 72.1519,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Bhavnagar, Gujarat, India",
+      "geo_flags": []
+    },
+    "bikaner": {
+      "lat": 28.0229,
+      "lon": 73.3119,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Bikaner, Rajasthan, India",
+      "geo_flags": []
+    },
+    "bilashi": {
+      "lat": 16.9833,
+      "lon": 74.0333,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Bilashi, Sangli, Maharashtra, India",
+      "geo_flags": []
+    },
+    "bobbili": {
+      "lat": 18.5729,
+      "lon": 83.3587,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Bobbili, Vizianagaram, Andhra Pradesh, India",
+      "geo_flags": []
+    },
+    "brookline massachusetts": {
+      "lat": 42.3337,
+      "lon": -71.1209,
+      "country_iso": "US",
+      "iana_tz": "America/New_York",
+      "canonical_name": "Brookline, Massachusetts, USA",
+      "geo_flags": []
+    },
+    "bucharest romania": {
+      "lat": 44.4268,
+      "lon": 26.1025,
+      "country_iso": "RO",
+      "iana_tz": "Europe/Bucharest",
+      "canonical_name": "Bucharest, Romania",
+      "geo_flags": []
+    },
+    "buenos aires argentina": {
+      "lat": -34.6037,
+      "lon": -58.3816,
+      "country_iso": "AR",
+      "iana_tz": "America/Argentina/Buenos_Aires",
+      "canonical_name": "Buenos Aires, Argentina",
+      "geo_flags": []
+    },
+    "chandigarh": {
+      "lat": 30.7333,
+      "lon": 76.7794,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Chandigarh, India",
+      "geo_flags": []
+    },
+    "chennai": {
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Chennai, Tamil Nadu, India",
+      "geo_flags": []
+    },
+    "chicago illinois": {
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "country_iso": "US",
+      "iana_tz": "America/Chicago",
+      "canonical_name": "Chicago, Illinois, USA",
+      "geo_flags": []
+    },
+    "chikhli buldana": {
+      "lat": 20.2462,
+      "lon": 76.268,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Chikhli, Buldhana, Maharashtra, India",
+      "geo_flags": []
+    },
+    "coyoacan mexico city": {
+      "lat": 19.3467,
+      "lon": -99.1617,
+      "country_iso": "MX",
+      "iana_tz": "America/Mexico_City",
+      "canonical_name": "Coyoacán, Mexico City, Mexico",
+      "geo_flags": [
+        "VERIFIED_NOT_SONORA_TYPO"
+      ]
+    },
+    "delhi": {
+      "lat": 28.6139,
+      "lon": 77.209,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "New Delhi / Delhi, India",
+      "geo_flags": []
+    },
+    "dhanbad": {
+      "lat": 23.7954,
+      "lon": 86.427,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Dhanbad, Jharkhand, India",
+      "geo_flags": []
+    },
+    "dindigul": {
+      "lat": 10.3629,
+      "lon": 77.9758,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Dindigul, Tamil Nadu, India",
+      "geo_flags": []
+    },
+    "disa": {
+      "lat": 24.2585,
+      "lon": 72.1907,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Deesa (Disa), Banaskantha, Gujarat, India",
+      "geo_flags": [
+        "HISTORICAL_CITY_NAME_ALIAS"
+      ]
+    },
+    "dombivali": {
+      "lat": 19.2167,
+      "lon": 73.0833,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Dombivli, Thane, Maharashtra, India",
+      "geo_flags": []
+    },
+    "dublin ireland": {
+      "lat": 53.3498,
+      "lon": -6.2603,
+      "country_iso": "IE",
+      "iana_tz": "Europe/Dublin",
+      "canonical_name": "Dublin, Ireland",
+      "geo_flags": []
+    },
+    "durgapur": {
+      "lat": 23.5204,
+      "lon": 87.3119,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Durgapur, West Bengal, India",
+      "geo_flags": []
+    },
+    "eluru": {
+      "lat": 16.7117,
+      "lon": 81.1031,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Eluru, Andhra Pradesh, India",
+      "geo_flags": []
+    },
+    "gadag betgery": {
+      "lat": 15.4167,
+      "lon": 75.6167,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Gadag-Betageri, Karnataka, India",
+      "geo_flags": []
+    },
+    "gent belgium": {
+      "lat": 51.05,
+      "lon": 3.7167,
+      "country_iso": "BE",
+      "iana_tz": "Europe/Brussels",
+      "canonical_name": "Ghent (Gent), Belgium",
+      "geo_flags": []
+    },
+    "gudur": {
+      "lat": 14.1473,
+      "lon": 79.8477,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Gudur, Tirupati/Nellore, Andhra Pradesh, India",
+      "geo_flags": [
+        "GEO_SECONDARY_HOMONYM_NOTED"
+      ]
+    },
+    "guwahati": {
+      "lat": 26.1445,
+      "lon": 91.7362,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Guwahati, Assam, India",
+      "geo_flags": []
+    },
+    "hassan": {
+      "lat": 12.9824,
+      "lon": 76.1137,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Hassan, Karnataka, India",
+      "geo_flags": []
+    },
+    "hathras": {
+      "lat": 27.6,
+      "lon": 78.05,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Hathras, Uttar Pradesh, India",
+      "geo_flags": []
+    },
+    "hindaun": {
+      "lat": 26.7318,
+      "lon": 77.0353,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Hindaun City, Karauli, Rajasthan, India",
+      "geo_flags": []
+    },
+    "honolulu hawaii": {
+      "lat": 21.3069,
+      "lon": -157.8583,
+      "country_iso": "US",
+      "iana_tz": "Pacific/Honolulu",
+      "canonical_name": "Honolulu, Hawaii, USA",
+      "geo_flags": []
+    },
+    "howrah": {
+      "lat": 22.5958,
+      "lon": 88.2636,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Howrah, West Bengal, India",
+      "geo_flags": []
+    },
+    "jaipur": {
+      "lat": 26.9124,
+      "lon": 75.7873,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Jaipur, Rajasthan, India",
+      "geo_flags": []
+    },
+    "jammu": {
+      "lat": 32.7266,
+      "lon": 74.857,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Jammu, Jammu & Kashmir, India",
+      "geo_flags": []
+    },
+    "jersey city new jersey": {
+      "lat": 40.7178,
+      "lon": -74.0431,
+      "country_iso": "US",
+      "iana_tz": "America/New_York",
+      "canonical_name": "Jersey City, New Jersey, USA",
+      "geo_flags": []
+    },
+    "jorhat": {
+      "lat": 26.75,
+      "lon": 94.22,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Jorhat, Assam, India",
+      "geo_flags": []
+    },
+    "kalna": {
+      "lat": 23.2175,
+      "lon": 88.3525,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Kalna, Purba Bardhaman, West Bengal, India",
+      "geo_flags": []
+    },
+    "kalyan": {
+      "lat": 19.2403,
+      "lon": 73.1305,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Kalyan, Maharashtra, India",
+      "geo_flags": []
+    },
+    "kanpur": {
+      "lat": 26.4499,
+      "lon": 80.3319,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Kanpur, Uttar Pradesh, India",
+      "geo_flags": []
+    },
+    "kapurthala": {
+      "lat": 31.3794,
+      "lon": 75.3847,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Kapurthala, Punjab, India",
+      "geo_flags": []
+    },
+    "karimnagar": {
+      "lat": 18.43,
+      "lon": 79.15,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Karimnagar, Telangana, India",
+      "geo_flags": []
+    },
+    "kolkata": {
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Kolkata, West Bengal, India",
+      "geo_flags": []
+    },
+    "kothamangalam": {
+      "lat": 10.0602,
+      "lon": 76.6351,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Kothamangalam, Ernakulam, Kerala, India",
+      "geo_flags": []
+    },
+    "kottayam": {
+      "lat": 9.5916,
+      "lon": 76.5222,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Kottayam, Kerala, India",
+      "geo_flags": []
+    },
+    "kuala lumpur malaysia": {
+      "lat": 3.139,
+      "lon": 101.6869,
+      "country_iso": "MY",
+      "iana_tz": "Asia/Kuala_Lumpur",
+      "canonical_name": "Kuala Lumpur, Malaysia",
+      "geo_flags": []
+    },
+    "kundara": {
+      "lat": 8.9602,
+      "lon": 76.6788,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Kundara, Kollam, Kerala, India",
+      "geo_flags": []
+    },
+    "lohardaga": {
+      "lat": 23.43,
+      "lon": 84.68,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Lohardaga, Jharkhand, India",
+      "geo_flags": []
+    },
+    "london england": {
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "country_iso": "GB",
+      "iana_tz": "Europe/London",
+      "canonical_name": "London, United Kingdom",
+      "geo_flags": []
+    },
+    "long beach california": {
+      "lat": 33.7701,
+      "lon": -118.1937,
+      "country_iso": "US",
+      "iana_tz": "America/Los_Angeles",
+      "canonical_name": "Long Beach, California, USA",
+      "geo_flags": []
+    },
+    "lorain ohio": {
+      "lat": 41.4528,
+      "lon": -82.1824,
+      "country_iso": "US",
+      "iana_tz": "America/New_York",
+      "canonical_name": "Lorain, Ohio, USA",
+      "geo_flags": []
+    },
+    "los angeles california": {
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "country_iso": "US",
+      "iana_tz": "America/Los_Angeles",
+      "canonical_name": "Los Angeles, California, USA",
+      "geo_flags": []
+    },
+    "louisville kentucky": {
+      "lat": 38.2527,
+      "lon": -85.7585,
+      "country_iso": "US",
+      "iana_tz": "America/Kentucky/Louisville",
+      "canonical_name": "Louisville, Kentucky, USA",
+      "geo_flags": []
+    },
+    "lubumbashi congo": {
+      "lat": -11.6609,
+      "lon": 27.4794,
+      "country_iso": "CD",
+      "iana_tz": "Africa/Lubumbashi",
+      "canonical_name": "Lubumbashi, DR Congo",
+      "geo_flags": []
+    },
+    "lucknow": {
+      "lat": 26.8467,
+      "lon": 80.9462,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Lucknow, Uttar Pradesh, India",
+      "geo_flags": []
+    },
+    "ludhiana": {
+      "lat": 30.901,
+      "lon": 75.8573,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Ludhiana, Punjab, India",
+      "geo_flags": []
+    },
+    "mangaluru": {
+      "lat": 12.9141,
+      "lon": 74.856,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Mangaluru, Karnataka, India",
+      "geo_flags": []
+    },
+    "mathura": {
+      "lat": 27.4924,
+      "lon": 77.6737,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Mathura, Uttar Pradesh, India",
+      "geo_flags": []
+    },
+    "meerut": {
+      "lat": 28.9845,
+      "lon": 77.7064,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Meerut, Uttar Pradesh, India",
+      "geo_flags": []
+    },
+    "mettur": {
+      "lat": 11.788,
+      "lon": 77.8008,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Mettur, Salem, Tamil Nadu, India",
+      "geo_flags": []
+    },
+    "mumbai": {
+      "lat": 19.076,
+      "lon": 72.8777,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Mumbai, Maharashtra, India",
+      "geo_flags": []
+    },
+    "muradnagar": {
+      "lat": 28.78,
+      "lon": 77.5,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Muradnagar, Ghaziabad, Uttar Pradesh, India",
+      "geo_flags": []
+    },
+    "muscat oman": {
+      "lat": 23.5889,
+      "lon": 58.4083,
+      "country_iso": "OM",
+      "iana_tz": "Asia/Muscat",
+      "canonical_name": "Muscat, Oman",
+      "geo_flags": []
+    },
+    "mysore": {
+      "lat": 12.2958,
+      "lon": 76.6394,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Mysuru (Mysore), Karnataka, India",
+      "geo_flags": [
+        "HISTORICAL_CITY_NAME_ALIAS"
+      ]
+    },
+    "nagpur": {
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Nagpur, Maharashtra, India",
+      "geo_flags": []
+    },
+    "new delhi": {
+      "lat": 28.6139,
+      "lon": 77.209,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "New Delhi, India",
+      "geo_flags": []
+    },
+    "new york usa": {
+      "lat": 40.7128,
+      "lon": -74.006,
+      "country_iso": "US",
+      "iana_tz": "America/New_York",
+      "canonical_name": "New York City, New York, USA",
+      "geo_flags": []
+    },
+    "nilambur": {
+      "lat": 11.2678,
+      "lon": 76.2064,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Nilambur, Malappuram, Kerala, India",
+      "geo_flags": []
+    },
+    "nohar": {
+      "lat": 29.1829,
+      "lon": 74.7706,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Nohar, Hanumangarh, Rajasthan, India",
+      "geo_flags": []
+    },
+    "owensboro kentucky": {
+      "lat": 37.7742,
+      "lon": -87.1133,
+      "country_iso": "US",
+      "iana_tz": "America/Chicago",
+      "canonical_name": "Owensboro, Kentucky, USA",
+      "geo_flags": []
+    },
+    "patna": {
+      "lat": 25.5941,
+      "lon": 85.1376,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Patna, Bihar, India",
+      "geo_flags": []
+    },
+    "pileru": {
+      "lat": 13.6558,
+      "lon": 78.9385,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Pileru, Annamayya, Andhra Pradesh, India",
+      "geo_flags": []
+    },
+    "pondichery": {
+      "lat": 11.9416,
+      "lon": 79.8083,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Puducherry (Pondicherry), India",
+      "geo_flags": [
+        "HISTORICAL_CITY_NAME_ALIAS"
+      ]
+    },
+    "pune": {
+      "lat": 18.5204,
+      "lon": 73.8567,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Pune, Maharashtra, India",
+      "geo_flags": []
+    },
+    "queens new york": {
+      "lat": 40.7282,
+      "lon": -73.7949,
+      "country_iso": "US",
+      "iana_tz": "America/New_York",
+      "canonical_name": "Queens, New York, USA",
+      "geo_flags": []
+    },
+    "rajahmundry": {
+      "lat": 17.0005,
+      "lon": 81.804,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Rajamahendravaram (Rajahmundry), Andhra Pradesh, India",
+      "geo_flags": []
+    },
+    "rajkot": {
+      "lat": 22.3039,
+      "lon": 70.8022,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Rajkot, Gujarat, India",
+      "geo_flags": []
+    },
+    "ranchi": {
+      "lat": 23.3441,
+      "lon": 85.3096,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Ranchi, Jharkhand, India",
+      "geo_flags": []
+    },
+    "rewa": {
+      "lat": 24.5381,
+      "lon": 81.2953,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Rewa, Madhya Pradesh, India",
+      "geo_flags": []
+    },
+    "rome italy": {
+      "lat": 41.9028,
+      "lon": 12.4964,
+      "country_iso": "IT",
+      "iana_tz": "Europe/Rome",
+      "canonical_name": "Rome, Italy",
+      "geo_flags": []
+    },
+    "san francisco california": {
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "country_iso": "US",
+      "iana_tz": "America/Los_Angeles",
+      "canonical_name": "San Francisco, California, USA",
+      "geo_flags": []
+    },
+    "sao paulo brazil": {
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "country_iso": "BR",
+      "iana_tz": "America/Sao_Paulo",
+      "canonical_name": "São Paulo, Brazil",
+      "geo_flags": []
+    },
+    "secunderabad": {
+      "lat": 17.4399,
+      "lon": 78.4983,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Secunderabad, Telangana, India",
+      "geo_flags": []
+    },
+    "seraikella": {
+      "lat": 22.699,
+      "lon": 85.9315,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Seraikela, Jharkhand, India",
+      "geo_flags": []
+    },
+    "shillong": {
+      "lat": 25.5788,
+      "lon": 91.8933,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Shillong, Meghalaya, India",
+      "geo_flags": []
+    },
+    "sihora road": {
+      "lat": 23.4092,
+      "lon": 80.1834,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Sihora Road, Jabalpur, Madhya Pradesh, India",
+      "geo_flags": []
+    },
+    "singapore": {
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "country_iso": "SG",
+      "iana_tz": "Asia/Singapore",
+      "canonical_name": "Singapore",
+      "geo_flags": []
+    },
+    "solapur": {
+      "lat": 17.6599,
+      "lon": 75.9064,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Solapur, Maharashtra, India",
+      "geo_flags": []
+    },
+    "split croatia": {
+      "lat": 43.5089,
+      "lon": 16.4392,
+      "country_iso": "HR",
+      "iana_tz": "Europe/Zagreb",
+      "canonical_name": "Split, Croatia",
+      "geo_flags": []
+    },
+    "srirangam": {
+      "lat": 10.87,
+      "lon": 78.68,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Srirangam, Tiruchirappalli, Tamil Nadu, India",
+      "geo_flags": []
+    },
+    "suri": {
+      "lat": 23.91,
+      "lon": 87.527,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Suri, Birbhum, West Bengal, India",
+      "geo_flags": []
+    },
+    "tiruchirappalli": {
+      "lat": 10.7905,
+      "lon": 78.7047,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Tiruchirappalli, Tamil Nadu, India",
+      "geo_flags": []
+    },
+    "toronto canada": {
+      "lat": 43.6532,
+      "lon": -79.3832,
+      "country_iso": "CA",
+      "iana_tz": "America/Toronto",
+      "canonical_name": "Toronto, Ontario, Canada",
+      "geo_flags": []
+    },
+    "trichur": {
+      "lat": 10.5276,
+      "lon": 76.2144,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Thrissur (Trichur), Kerala, India",
+      "geo_flags": [
+        "HISTORICAL_CITY_NAME_ALIAS"
+      ]
+    },
+    "udupi": {
+      "lat": 13.3409,
+      "lon": 74.7421,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Udupi, Karnataka, India",
+      "geo_flags": []
+    },
+    "ulm germany": {
+      "lat": 48.3984,
+      "lon": 9.9916,
+      "country_iso": "DE",
+      "iana_tz": "Europe/Berlin",
+      "canonical_name": "Ulm, Germany",
+      "geo_flags": []
+    },
+    "vadodara": {
+      "lat": 22.3072,
+      "lon": 73.1812,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Vadodara, Gujarat, India",
+      "geo_flags": []
+    },
+    "varanasi": {
+      "lat": 25.3176,
+      "lon": 82.9739,
+      "country_iso": "IN",
+      "iana_tz": "Asia/Kolkata",
+      "canonical_name": "Varanasi, Uttar Pradesh, India",
+      "geo_flags": []
+    },
+    "warsaw poland": {
+      "lat": 52.2297,
+      "lon": 21.0122,
+      "country_iso": "PL",
+      "iana_tz": "Europe/Warsaw",
+      "canonical_name": "Warsaw, Poland",
+      "geo_flags": []
+    },
+    "washington dc": {
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "country_iso": "US",
+      "iana_tz": "America/New_York",
+      "canonical_name": "Washington, D.C., USA",
+      "geo_flags": []
+    }
+  },
+  "aliases": {
+    "aberdeen, washington, usa": "aberdeen washington",
+    "agra (india)": "agra",
+    "ahmedabad": "ahmedabad",
+    "ahmedabad (india)": "ahmedabad",
+    "akola (india)": "akola",
+    "alagapuri (india)": "alagapuri",
+    "allahabad (india)": "allahabad",
+    "ambala cantt. ( india)": "ambala cantt",
+    "amritsar": "amritsar",
+    "anantapur (india)": "anantapur",
+    "asika (india)": "asika",
+    "bakloh cantt (india)": "bakloh cantt",
+    "bangalore city": "bangalore",
+    "bapatla (india)": "bapatla",
+    "baroda (india)": "baroda",
+    "bhabua (india)": "bhabua",
+    "bhanjanagar,odisha": "bhanjanagar",
+    "bhavnagar (india)": "bhavnagar",
+    "bilashi (india)": "bilashi",
+    "bobbili,andhra": "bobbili",
+    "borough of queens, new york, usa": "queens new york",
+    "brookline, massachusetts, usa": "brookline massachusetts",
+    "bucharest (romania)": "bucharest romania",
+    "buenos aires, argentina": "buenos aires argentina",
+    "chandigarh (india)": "chandigarh",
+    "chennai": "chennai",
+    "chennai (india)": "chennai",
+    "chicago, illinois, usa": "chicago illinois",
+    "chikhli (buldana, india)": "chikhli buldana",
+    "coyoacán, mexico city, mexico": "coyoacan mexico city",
+    "delhi (india)": "delhi",
+    "delhi, india": "delhi",
+    "dhanbad (india)": "dhanbad",
+    "dindigul (india)": "dindigul",
+    "disa (india)": "disa",
+    "dombivali (india)": "dombivali",
+    "dublin ,ireland": "dublin ireland",
+    "durgapur (india)": "durgapur",
+    "durgapur west bengal": "durgapur",
+    "eluru (india)": "eluru",
+    "gadag betgery (india)": "gadag betgery",
+    "gent (belgium)": "gent belgium",
+    "gudur (india)": "gudur",
+    "guwahati (india)": "guwahati",
+    "hassan (india)": "hassan",
+    "hathras (india)": "hathras",
+    "hindaun city (rajasthan – india)": "hindaun",
+    "honolulu, hawaii, usa": "honolulu hawaii",
+    "howrah, (india)": "howrah",
+    "jaipur (india)": "jaipur",
+    "jammu (india)": "jammu",
+    "jersey city, new jersey, usa": "jersey city new jersey",
+    "jorhat (india)": "jorhat",
+    "kalna (india)": "kalna",
+    "kalyan (india)": "kalyan",
+    "kanpur, uttar pradesh": "kanpur",
+    "kapurthala (india)": "kapurthala",
+    "karimnagar (india)": "karimnagar",
+    "kolkata": "kolkata",
+    "kolkata (india)": "kolkata",
+    "kothamangalam, (kerala india)": "kothamangalam",
+    "kottayam (india)": "kottayam",
+    "kuala lumpur (malaysia)": "kuala lumpur malaysia",
+    "kundara (india)": "kundara",
+    "lohardaga (india)": "lohardaga",
+    "london, england": "london england",
+    "long beach, california, usa": "long beach california",
+    "lorain, ohio, usa": "lorain ohio",
+    "los angeles, california, usa": "los angeles california",
+    "louisville, kentucky, usa": "louisville kentucky",
+    "lubumbashi, congo": "lubumbashi congo",
+    "lucknow": "lucknow",
+    "ludhiana, punjab": "ludhiana",
+    "mangaluru (india)": "mangaluru",
+    "meerut (india)": "meerut",
+    "mettur (india)": "mettur",
+    "mumbai": "mumbai",
+    "mumbai (india)": "mumbai",
+    "mumbai,india": "mumbai",
+    "muradnagar (india)": "muradnagar",
+    "muscat (oman)": "muscat oman",
+    "mysore (india)": "mysore",
+    "nagpur (india)": "nagpur",
+    "new delhi (india)": "new delhi",
+    "new york (usa)": "new york usa",
+    "nilambur (india)": "nilambur",
+    "nohar (india)": "nohar",
+    "owensboro, kentucky, usa": "owensboro kentucky",
+    "patna (bihar)": "patna",
+    "patna (india)": "patna",
+    "patna, bihar, india": "patna",
+    "pileru (india)": "pileru",
+    "pondichery (india)": "pondichery",
+    "pune (india)": "pune",
+    "pune (maharashtra)(india)": "pune",
+    "pune, maharashtra": "pune",
+    "rajahmundry, india": "rajahmundry",
+    "ranchi (india)": "ranchi",
+    "rewa (madhya pradesh)": "rewa",
+    "rome (italy)": "rome italy",
+    "san francisco, california, usa": "san francisco california",
+    "secunderabad (india)": "secunderabad",
+    "seraikella (india)": "seraikella",
+    "shillong (india)": "shillong",
+    "sihora road (india)": "sihora road",
+    "singapore (singapore)": "singapore",
+    "solapur (india)": "solapur",
+    "split (croatia)": "split croatia",
+    "srirangam (india)": "srirangam",
+    "suri (india)": "suri",
+    "são paulo, brazil": "sao paulo brazil",
+    "tiruchirappalli, tamilnadu(india)": "tiruchirappalli",
+    "toronto (canada)": "toronto canada",
+    "trichur (india)": "trichur",
+    "udupi karnataka": "udupi",
+    "ulm, germany": "ulm germany",
+    "vadodara": "vadodara",
+    "varanasi (india)": "varanasi",
+    "warsaw, poland": "warsaw poland",
+    "washington dc, (usa)": "washington dc",
+    "अलीगढ़ (उत्तर प्रदेश)": "aligarh",
+    "औरैया (उत्तरप्रदेश)": "auraiya",
+    "दिल्ली": "delhi",
+    "बाड़मेर, राजस्थान": "barmer",
+    "बीकानेर (राजस्थान)": "bikaner",
+    "मथुरा उत्तर प्रदेश": "mathura",
+    "राजकोट (गुजरात)": "rajkot",
+    "सोलापूर, महाराष्ट्र": "solapur"
+  }
+}

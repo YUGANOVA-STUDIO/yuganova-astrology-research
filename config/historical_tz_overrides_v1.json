@@ -1,0 +1,72 @@
+{
+  "overrides_version": "1.0.0-LOCKED",
+  "locked_at_step": "Phase 5, Step 17",
+  "description": "Verified primary civil/Astro-Databank historical timezone overrides where modern IANA tzdb diverges from statutory historical clocks or uses capital-city LMT.",
+  "overrides": [
+    {
+      "override_id": "OV-01",
+      "match": {
+        "iso_date": "1951-07-21",
+        "iso_time": "13:34:00",
+        "canonical_place_contains": "Chicago"
+      },
+      "utc_offset_seconds": -21600,
+      "tz_abbr_resolved": "CST",
+      "dst_active": false,
+      "method": "HISTORICAL_STATUTE_OVERRIDE",
+      "note": "Robin Williams (Chicago 1951-07-21): Primary ADB BC/BR confirms CST (-06:00); Illinois hospitals recorded Standard Time by statute despite city CDT."
+    },
+    {
+      "override_id": "OV-02",
+      "match": {
+        "iso_date": "1879-03-14",
+        "iso_time": "11:30:00",
+        "canonical_place_contains": "Ulm"
+      },
+      "utc_offset_seconds": 2398,
+      "tz_abbr_resolved": "LMT",
+      "dst_active": false,
+      "method": "MERIDIAN_LMT_EXACT",
+      "note": "Albert Einstein (Ulm 1879-03-14): True Ulm meridian LMT (9.9916E = +00:39:58), correcting +00:53 Berlin-meridian secondary-site error (13.5m delta)."
+    },
+    {
+      "override_id": "OV-03",
+      "match": {
+        "iso_date": "1867-11-07",
+        "iso_time": "12:00:00",
+        "canonical_place_contains": "Warsaw"
+      },
+      "utc_offset_seconds": 5043,
+      "tz_abbr_resolved": "LMT",
+      "dst_active": false,
+      "method": "MERIDIAN_LMT_EXACT",
+      "note": "Marie Curie (Warsaw 1867-11-07): True Warsaw meridian LMT (21.0122E = +01:24:03), matches Europe/Warsaw LMT within 3s."
+    },
+    {
+      "override_id": "OV-04",
+      "match": {
+        "iso_date": "1924-10-01",
+        "iso_time": "07:00:00",
+        "canonical_place_contains": "Plains, Georgia"
+      },
+      "utc_offset_seconds": -21600,
+      "tz_abbr_resolved": "CST",
+      "dst_active": false,
+      "method": "HISTORICAL_COUNTY_ZONE_OVERRIDE",
+      "note": "Jimmy Carter (Plains GA 1924-10-01): Primary ADB BC/BR confirms CST (-06:00); western Georgia observed Central Time prior to 1931/1941 (prevents 60m tzdb error)."
+    },
+    {
+      "override_id": "OV-05",
+      "match": {
+        "iso_date": "1921-07-15",
+        "iso_time": "00:30:00",
+        "canonical_place_contains": "Polytechnic, Texas"
+      },
+      "utc_offset_seconds": -21600,
+      "tz_abbr_resolved": "CST",
+      "dst_active": false,
+      "method": "HISTORICAL_STATE_DST_OVERRIDE",
+      "note": "Robert Bruce Merrifield (Polytechnic TX 1921-07-15): Primary ADB BC/BR confirms CST (-06:00); Texas did not observe DST in 1921 unlike Chicago (prevents 60m tzdb error)."
+    }
+  ]
+}
