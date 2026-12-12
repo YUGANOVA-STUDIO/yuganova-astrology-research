@@ -1,0 +1,8 @@
+# YugaNova Phase 3 — Verified Live Quarantine Completion URLs (Step 10)
+# Run via GitHub Actions: mode=urls, cohort=IQ, wave_id=W10B, input_path=batches/phase3_quarantine_urls.txt
+# Each URL below was live-verified during Step 10 to recover truncated query bodies without guessing (AF-03).
+https://anoopastrosutra.com/2016/07/10/astrology-prediction-query-by-maliha-rana-from-new-york-ny-usa/
+https://anoopastrosutra.com/2016/03/18/astrology-prediction-query-by-arvind-nair-from-singapore-singapore/
+https://anoopastrosutra.com/2023/11/21/astrology-prediction-query-by-govinda-maheshwari-from-karachi-pakistan/
+https://anoopastrosutra.com/2017/12/25/astrology-prediction-query-by-vishnu-from-ernakulam-india/
+https://anoopastrosutra.com/2013/03/04/query-by-pg-for-his-sister-from-mumbai-india/

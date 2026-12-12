@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local OS files
+.env
+.DS_Store
+Thumbs.db
+
+# Temporary scratch outputs
+tmp/
+*.tmp

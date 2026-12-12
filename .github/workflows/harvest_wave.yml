@@ -1,0 +1,128 @@
+name: Phase 3 — Harvest & SHA-256 Gate Validator
+
+on:
+  workflow_dispatch:
+    inputs:
+      wave_id:
+        description: "Wave ID (default: W01W10 for Checkpoint 1)"
+        required: true
+        default: "W01W10"
+      cohort:
+        description: "Cohort type"
+        required: true
+        type: choice
+        default: "IQ"
+        options:
+          - IQ
+          - AA
+          - NC
+          - LM
+      default_domain:
+        description: "Fallback macro domain if blank"
+        required: true
+        type: choice
+        default: "DOM-01"
+        options:
+          - DOM-01
+          - DOM-02
+          - DOM-03
+          - DOM-04
+          - DOM-05
+          - DOM-06
+          - DOM-07
+          - DOM-08
+          - DOM-09
+          - DOM-10
+          - DOM-11
+          - DOM-12
+          - DOM-13
+          - DOM-14
+      mode:
+        description: "Execution mode"
+        required: true
+        type: choice
+        default: "csv"
+        options:
+          - csv
+          - urls
+          - audit_only
+      input_path:
+        description: "Repo path to CSV or URLs file (ignored in audit_only)"
+        required: false
+        default: "batches/phase3_iq_w01_w10.csv"
+      delay_seconds:
+        description: "Polite HTTP delay in seconds (urls mode only)"
+        required: false
+        default: "2.0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yuganova-phase3-ledger-write
+  cancel-in-progress: false
+
+jobs:
+  run-harvest-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install --quiet -r requirements.txt
+
+      - name: Validate locked Phase 1-2 JSON contracts
+        run: |
+          python -c "import json; json.load(open('config/astro_contract_v1.json')); json.load(open('config/significator_map_v1.json')); print('[OK] Contracts valid')"
+
+      - name: Run Phase 3 Harvester & SHA-256 Gate Validator
+        if: inputs.mode != 'audit_only'
+        run: |
+          if [ "${{ inputs.mode }}" = "urls" ]; then
+            python scripts/yn_harvest_pipeline.py \
+              --wave "${{ inputs.wave_id }}" \
+              --cohort "${{ inputs.cohort }}" \
+              --default-domain "${{ inputs.default_domain }}" \
+              --urls "${{ inputs.input_path }}" \
+              --delay "${{ inputs.delay_seconds }}" \
+              --data-dir data
+          else
+            python scripts/yn_harvest_pipeline.py \
+              --wave "${{ inputs.wave_id }}" \
+              --cohort "${{ inputs.cohort }}" \
+              --default-domain "${{ inputs.default_domain }}" \
+              --ingest-csv "${{ inputs.input_path }}" \
+              --data-dir data
+          fi
+
+      - name: Rebuild Corpus Audit Dashboard & Job Summary
+        run: python scripts/audit_corpus_stats.py --data-dir data
+
+      - name: Upload Wave Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase3-ledger-${{ inputs.wave_id }}
+          path: data/
+          retention-days: 90
+
+      - name: Commit Audited Ledgers Safely Back to Repo
+        run: |
+          git config user.name "YugaNova-Research-Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No ledger changes to commit."
+          else
+            git commit -m "Phase 3 (${{ inputs.wave_id }} / ${{ inputs.mode }}): update audited ledgers & dashboard"
+            git pull --rebase origin "${{ github.ref_name }}"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi

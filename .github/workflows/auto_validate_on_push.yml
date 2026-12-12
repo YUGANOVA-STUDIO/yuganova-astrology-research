@@ -1,0 +1,46 @@
+name: Auto-Check — Validate Contracts, Scripts & Batch CSVs
+
+on:
+  push:
+    paths:
+      - "batches/**"
+      - "config/**"
+      - "scripts/**"
+  pull_request:
+    paths:
+      - "batches/**"
+      - "config/**"
+      - "scripts/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install --quiet -r requirements.txt
+
+      - name: Syntax check all Python scripts
+        run: python -m py_compile scripts/yn_harvest_pipeline.py scripts/audit_corpus_stats.py
+
+      - name: Validate JSON contracts
+        run: python -c "import json; c=json.load(open('config/astro_contract_v1.json')); s=json.load(open('config/significator_map_v1.json')); assert c['contract_version']=='1.0.0-LOCKED' and len(s['domains'])==14; print('[OK] Phase 1-2 contracts verified (14 domains locked)')"
+
+      - name: Validate all CSV batch headers in batches/
+        run: |
+          for f in batches/*.csv; do
+            [ -e "$f" ] || continue
+            echo "Checking $f ..."
+            python scripts/yn_harvest_pipeline.py --wave CHECK --ingest-csv "$f" --validate-only
+          done

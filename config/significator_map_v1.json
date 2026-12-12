@@ -1,0 +1,488 @@
+{
+  "significator_map_version": "1.0.0-LOCKED",
+  "contract_ref": "config/astro_contract_v1.json#v1.0.0-LOCKED",
+  "epistemic_default": "CLASSICAL_BASELINE",
+  "domains": {
+    "DOM-01": {
+      "name": "Career, Employment & Professional Growth",
+      "safety_class": "STANDARD",
+      "primary_houses": [
+        10,
+        6,
+        2,
+        11
+      ],
+      "negation_houses": [
+        9,
+        8,
+        12
+      ],
+      "natural_karakas": [
+        "Saturn",
+        "Sun",
+        "Mercury",
+        "Jupiter"
+      ],
+      "passive_jaimini_karakas": [
+        "AmK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D10"
+      ],
+      "vargas_secondary": [
+        "D9"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-01"
+      ]
+    },
+    "DOM-02": {
+      "name": "Business, Entrepreneurship & Partnerships",
+      "safety_class": "STANDARD",
+      "primary_houses": [
+        7,
+        10,
+        11,
+        3
+      ],
+      "negation_houses": [
+        6,
+        8,
+        12
+      ],
+      "natural_karakas": [
+        "Mercury",
+        "Jupiter",
+        "Venus"
+      ],
+      "passive_jaimini_karakas": [
+        "AmK",
+        "DK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D10"
+      ],
+      "vargas_secondary": [
+        "D2",
+        "D9"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-02"
+      ]
+    },
+    "DOM-03": {
+      "name": "Wealth, Cash Flow, Debt & Speculation",
+      "safety_class": "STANDARD",
+      "primary_houses": [
+        2,
+        11,
+        5,
+        9
+      ],
+      "negation_houses": [
+        6,
+        8,
+        12
+      ],
+      "natural_karakas": [
+        "Jupiter",
+        "Venus",
+        "Mercury"
+      ],
+      "passive_jaimini_karakas": [
+        "AmK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D2"
+      ],
+      "vargas_secondary": [
+        "D9",
+        "D10"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-03"
+      ]
+    },
+    "DOM-04": {
+      "name": "Love, Romance, Dating & Pre-Marital Relationships",
+      "safety_class": "SENSITIVE_RELATIONSHIP",
+      "primary_houses": [
+        5,
+        7,
+        11,
+        12
+      ],
+      "negation_houses": [
+        4,
+        6,
+        8
+      ],
+      "natural_karakas": [
+        "Venus",
+        "Moon",
+        "Mars"
+      ],
+      "passive_jaimini_karakas": [
+        "DK",
+        "PK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D9"
+      ],
+      "vargas_secondary": [],
+      "linked_blank_ids": [
+        "BLANK-MODERN-04"
+      ]
+    },
+    "DOM-05": {
+      "name": "Marriage, Spousal Harmony & Divorce",
+      "safety_class": "SENSITIVE_RELATIONSHIP",
+      "primary_houses": [
+        7,
+        2,
+        4,
+        12
+      ],
+      "negation_houses": [
+        6,
+        8,
+        12
+      ],
+      "natural_karakas": [
+        "Venus",
+        "Jupiter"
+      ],
+      "passive_jaimini_karakas": [
+        "DK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D9"
+      ],
+      "vargas_secondary": [
+        "D30"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-05"
+      ]
+    },
+    "DOM-06": {
+      "name": "Physical Health, Chronic Illness & Bodily Vitality",
+      "safety_class": "HIGH_RISK_MEDICAL",
+      "primary_houses": [
+        1,
+        6,
+        8
+      ],
+      "negation_houses": [
+        6,
+        8,
+        12,
+        2,
+        7
+      ],
+      "natural_karakas": [
+        "Sun",
+        "Moon",
+        "Saturn",
+        "Mars"
+      ],
+      "passive_jaimini_karakas": [
+        "AK",
+        "GK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D30"
+      ],
+      "vargas_secondary": [
+        "D9",
+        "D60"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-06"
+      ]
+    },
+    "DOM-07": {
+      "name": "Mental Health, Emotional Distress & Directionlessness",
+      "safety_class": "HIGH_RISK_CRISIS_MENTAL",
+      "primary_houses": [
+        4,
+        1,
+        5
+      ],
+      "negation_houses": [
+        6,
+        8,
+        12
+      ],
+      "natural_karakas": [
+        "Moon",
+        "Mercury",
+        "Jupiter"
+      ],
+      "passive_jaimini_karakas": [
+        "AK",
+        "MK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D9",
+        "D16"
+      ],
+      "vargas_secondary": [
+        "D30"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-07"
+      ]
+    },
+    "DOM-08": {
+      "name": "Education, Competitive Exams & Academic Progress",
+      "safety_class": "STANDARD",
+      "primary_houses": [
+        4,
+        5,
+        9,
+        2
+      ],
+      "negation_houses": [
+        3,
+        6,
+        8,
+        12
+      ],
+      "natural_karakas": [
+        "Mercury",
+        "Jupiter"
+      ],
+      "passive_jaimini_karakas": [
+        "PK",
+        "AmK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D24"
+      ],
+      "vargas_secondary": [
+        "D9"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-08"
+      ]
+    },
+    "DOM-09": {
+      "name": "Foreign Settlement, Migration, Visas & Travel",
+      "safety_class": "STANDARD",
+      "primary_houses": [
+        12,
+        9,
+        7
+      ],
+      "negation_houses": [
+        4,
+        6,
+        8
+      ],
+      "natural_karakas": [
+        "Rahu",
+        "Moon",
+        "Saturn"
+      ],
+      "passive_jaimini_karakas": [
+        "AK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D4"
+      ],
+      "vargas_secondary": [
+        "D9",
+        "D10"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-09"
+      ]
+    },
+    "DOM-10": {
+      "name": "Family, Parents, Siblings & Progeny",
+      "safety_class": "MIXED_FAMILY_MEDICAL",
+      "primary_houses": [
+        5,
+        2,
+        4,
+        9,
+        3,
+        11
+      ],
+      "negation_houses": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "natural_karakas": [
+        "Jupiter",
+        "Moon",
+        "Sun",
+        "Mars"
+      ],
+      "passive_jaimini_karakas": [
+        "PK",
+        "MK",
+        "BK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D7",
+        "D12"
+      ],
+      "vargas_secondary": [
+        "D3"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-10"
+      ]
+    },
+    "DOM-11": {
+      "name": "Legal Disputes, Litigation, Enemies & Reputation",
+      "safety_class": "HIGH_RISK_LEGAL",
+      "primary_houses": [
+        6,
+        7,
+        10
+      ],
+      "negation_houses": [
+        8,
+        12
+      ],
+      "natural_karakas": [
+        "Mars",
+        "Saturn",
+        "Sun",
+        "Rahu"
+      ],
+      "passive_jaimini_karakas": [
+        "GK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D10",
+        "D30"
+      ],
+      "vargas_secondary": [
+        "D9"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-11"
+      ]
+    },
+    "DOM-12": {
+      "name": "Property, Real Estate, Vehicles & Ancestral Assets",
+      "safety_class": "STANDARD",
+      "primary_houses": [
+        4,
+        2,
+        8
+      ],
+      "negation_houses": [
+        3,
+        6,
+        12
+      ],
+      "natural_karakas": [
+        "Mars",
+        "Venus",
+        "Saturn"
+      ],
+      "passive_jaimini_karakas": [
+        "MK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D4"
+      ],
+      "vargas_secondary": [
+        "D16",
+        "D9"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-12"
+      ]
+    },
+    "DOM-13": {
+      "name": "Sudden Shocks, Accidents, Trauma & External Crises",
+      "safety_class": "HIGH_RISK_CRISIS_SAFETY",
+      "primary_houses": [
+        8,
+        1,
+        4
+      ],
+      "negation_houses": [
+        6,
+        8,
+        12,
+        2,
+        7
+      ],
+      "natural_karakas": [
+        "Mars",
+        "Rahu",
+        "Ketu",
+        "Saturn"
+      ],
+      "passive_jaimini_karakas": [
+        "GK",
+        "AK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D30"
+      ],
+      "vargas_secondary": [
+        "D16",
+        "D60"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-13"
+      ]
+    },
+    "DOM-14": {
+      "name": "Spirituality, Purpose, Occult & Existential Shifts",
+      "safety_class": "SENSITIVE_NON_FATALISM",
+      "primary_houses": [
+        9,
+        12,
+        8,
+        5
+      ],
+      "negation_houses": [
+        6,
+        8
+      ],
+      "natural_karakas": [
+        "Ketu",
+        "Jupiter",
+        "Saturn",
+        "Mercury"
+      ],
+      "passive_jaimini_karakas": [
+        "AK"
+      ],
+      "vargas_primary": [
+        "D1",
+        "D20"
+      ],
+      "vargas_secondary": [
+        "D9"
+      ],
+      "linked_blank_ids": [
+        "BLANK-MODERN-14"
+      ]
+    }
+  }
+}

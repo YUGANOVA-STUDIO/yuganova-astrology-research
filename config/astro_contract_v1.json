@@ -1,0 +1,72 @@
+{
+  "contract_version": "1.0.0-LOCKED",
+  "locked_at_step": "Phase 1, Step 3",
+  "ephemeris": {
+    "engine": "pyswisseph",
+    "ephemeris_data": "DE431",
+    "coordinate_frame": "GEOCENTRIC_APPARENT_SIDEREAL",
+    "ayanamsa_const": "SIDM_LAHIRI",
+    "node_const": "TRUE_NODE",
+    "log_mean_node_divergence": true,
+    "outer_planets_enabled": false,
+    "sunrise_mode": "UPPER_LIMB_REFRACTION"
+  },
+  "school_and_houses": {
+    "primary_school": "PARASHARI_BPHS",
+    "rashi_house_system": "WHOLE_SIGN",
+    "bhava_chalit_system": "SRIPATI",
+    "passive_overlays": {
+      "kp_star_sub_lords": true,
+      "jaimini_7_chara_karakas": true,
+      "arudha_padas": true
+    }
+  },
+  "dasha": {
+    "primary_system": "VIMSHOTTARI_120",
+    "year_length_mode": "GREGORIAN_SOLAR_365_2425",
+    "max_depth_tier_ab": "PRATYANTARDASHA",
+    "secondary_systems": [
+      "YOGINI_36"
+    ]
+  },
+  "vargas": {
+    "formula_standard": "PARASHARI_BPHS",
+    "active_charts": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D7",
+      "D9",
+      "D10",
+      "D12",
+      "D16",
+      "D20",
+      "D24",
+      "D30",
+      "D60"
+    ],
+    "d60_strict_tier_a_only": true
+  },
+  "planetary_rules": {
+    "aspect_mode": "WHOLE_SIGN_PARASHARI",
+    "rahu_ketu_drishti_579": true,
+    "combustion_orbs_deg": {
+      "Moon": 12.0,
+      "Mars": 17.0,
+      "Mercury_direct": 14.0,
+      "Mercury_retro": 12.0,
+      "Jupiter": 11.0,
+      "Venus_direct": 10.0,
+      "Venus_retro": 8.0,
+      "Saturn": 15.0
+    },
+    "graha_yuddha_orb_deg": 1.0,
+    "graha_yuddha_winner": "NORTHERN_ECLIPTIC_LATITUDE",
+    "ashtakavarga_standard": "BPHS_337"
+  },
+  "cusp_sensitivity_thresholds_deg": {
+    "d1_lagna_margin": 1.5,
+    "d9_lagna_margin": 0.4
+  }
+}

@@ -1,0 +1,4 @@
+# YugaNova Phase 3 URL Harvest List
+# Paste one public Q&A thread or Reddit thread URL per line.
+# Lines starting with '#' are ignored.
+# Script automatically obeys robots.txt, rate-limits requests, and strips third-party astrologer replies (AF-02).
