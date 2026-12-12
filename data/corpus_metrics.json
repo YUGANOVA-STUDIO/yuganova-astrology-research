@@ -1,0 +1,120 @@
+{
+  "updated_at_utc": "2026-12-12 10:07:22Z",
+  "total_audited": 131,
+  "status_counts": {
+    "PASS": 131
+  },
+  "cohort_counts": {
+    "INTERNET_QUERY": 131
+  },
+  "temporal_counts_pass": {
+    "T2": 7,
+    "T5": 98,
+    "T3": 5,
+    "T4": 10,
+    "T1": 11
+  },
+  "reason_counts": {
+    "OK": 131
+  },
+  "domain_stats": {
+    "DOM-01": {
+      "PASS": 20,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 9,
+      "NON_ROUNDED": 5
+    },
+    "DOM-02": {
+      "PASS": 6,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 1,
+      "NON_ROUNDED": 1
+    },
+    "DOM-03": {
+      "PASS": 11,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 1,
+      "NON_ROUNDED": 0
+    },
+    "DOM-04": {
+      "PASS": 8,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 0,
+      "NON_ROUNDED": 2
+    },
+    "DOM-05": {
+      "PASS": 12,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 1,
+      "NON_ROUNDED": 2
+    },
+    "DOM-06": {
+      "PASS": 11,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 7,
+      "NON_ROUNDED": 5
+    },
+    "DOM-07": {
+      "PASS": 7,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 2,
+      "NON_ROUNDED": 2
+    },
+    "DOM-08": {
+      "PASS": 9,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 3,
+      "NON_ROUNDED": 4
+    },
+    "DOM-09": {
+      "PASS": 9,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 2,
+      "NON_ROUNDED": 2
+    },
+    "DOM-10": {
+      "PASS": 6,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 1,
+      "NON_ROUNDED": 0
+    },
+    "DOM-11": {
+      "PASS": 7,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 1,
+      "NON_ROUNDED": 2
+    },
+    "DOM-12": {
+      "PASS": 11,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 2,
+      "NON_ROUNDED": 3
+    },
+    "DOM-13": {
+      "PASS": 7,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 3,
+      "NON_ROUNDED": 0
+    },
+    "DOM-14": {
+      "PASS": 7,
+      "QUARANTINE": 0,
+      "REJECT": 0,
+      "DATED_T1_T4": 0,
+      "NON_ROUNDED": 3
+    }
+  }
+}
